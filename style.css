@@ -1,0 +1,817 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    padding: 0;
+    margin: 0;
+
+
+}
+
+* {
+
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.main {
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/4ffe3d37-1fc1-4d93-b61a-1fa58c11ccff/web/IN-en-20251124-TRIFECTA-perspective_9f00d07d-f08e-494f-8907-92371138c534_large.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    opacity: 0.70;
+    background-color: black;
+
+}
+
+nav {
+    width: 80%;
+    ;
+    height: 10vh;
+    margin: auto auto;
+    display: flex;
+
+    padding-top: 15px;
+
+    justify-content: space-between;
+}
+
+
+
+nav img {
+
+    width: 170px;
+    position: relative;
+    z-index: 10;
+
+}
+
+nav button {
+
+    position: relative;
+    top: 12px;
+
+
+    z-index: 10;
+}
+
+
+
+.main>.hero {
+    background-position: center center;
+    hyphens: auto;
+    font-family: "Martel Sans", sans-serif;
+    height: calc(100% -44px -40px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    color: white;
+    gap: 20px;
+    padding: 5px 20px;
+    padding-top: 60px;
+    max-width: 100%;
+
+
+}
+
+.hero> :first-child,
+.hero> :nth-child(2),
+.hero> :nth-child(3) {
+    font-family: "Martel Sans", sans-serif;
+}
+
+.hero>:first-child {
+
+    font-size: 55px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.hero>:nth-child(2) {
+    font-size: 34px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.hero>:nth-child(3) {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+@media screen and (max-width: 717px) {
+    .main {
+        height: 80%;
+    }
+
+    .main .hero>:first-child {
+
+        font-size: 30px;
+        font-weight: 900;
+        text-align: center;
+    }
+
+    .main .hero>:nth-child(2) {
+        font-size: 15px;
+        font-weight: 900;
+        text-align: center;
+    }
+
+    .main.hero>:nth-child(3) {
+        font-size: 8px;
+        font-weight: 400;
+        text-align: center;
+    }
+
+}
+
+
+.rdbtn {
+
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn {
+    padding: 6px 15px;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+
+}
+
+.English {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    top: 16px;
+
+    background-color: rgba(0, 0, 0, 0.503);
+    border: 1px solid rgba(255, 255, 255, 0.367);
+    border-radius: 5px;
+}
+
+.English img {
+    width: 20px;
+
+
+}
+
+@media screen and (max-width: 405px) {
+    .main nav .btn {
+        padding: 5px 4px;
+
+    }
+
+}
+
+.input input::placeholder {
+    font-weight: 400;
+    color: white;
+    opacity: 1;
+}
+
+.input input {
+    border: 1px solid rgba(255, 255, 255, 0.367);
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.503);
+    color: white;
+    font-weight: 400;
+    font-size: 15px;
+    padding-left: 5px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-right: 60px;
+}
+
+
+
+.getstr {
+    padding-left: 7px;
+    padding-top: 11px;
+    padding-bottom: 13px;
+    padding-right: 7px;
+    font-size: 20px;
+    border: none;
+
+}
+
+@media screen and (max-width: 439px) {
+    .input input {
+        padding: 10px;
+    }
+
+    .getstr {
+        padding: 7px;
+
+    }
+}
+
+
+@media screen and (max-width: 630px) {
+    .main nav {
+        width: 90%;
+    }
+
+    .main nav .netflixlogo {
+        width: 135px;
+    }
+
+
+}
+
+
+.separte {
+    height: 7px;
+    background-color: rgba(54, 53, 53, 0.76);
+    position: relative;
+    z-index: 20;
+
+}
+
+.first {
+
+
+    width: 100%;
+
+}
+
+.trend {
+    /* Shorthand for centering (top/bottom margins remain 0) */
+    margin: 0 auto;
+
+    /* Keep the relative position for the absolute arrows */
+    position: relative;
+
+    /* Ensure no unwanted spacing from the body/parent */
+    box-sizing: border-box;
+    padding: 20px 0px;
+    width: 75%;
+    color: white;
+    max-width: 1200px;
+
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    cursor: pointer;
+    scrollbar-width: none;
+
+
+}
+
+.now {
+
+    position: relative;
+    z-index: 10;
+
+    align-items: center;
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+
+    padding: 15px 10px;
+    padding-left: 150px;
+
+
+}
+
+@media screen and (max-width: 585px) {
+    .now {
+        font-size: 25px;
+
+        padding-left: 50px;
+    }
+
+}
+
+.trend span {
+    align-items: center;
+
+    /* Ensure items do not shrink below their minimum size */
+    flex-shrink: 0;
+
+    /* Add space between items */
+    margin-right: 10px;
+    /* Small space between posters */
+    margin-left: 10px;
+    /* Small space between posters */
+
+    /* Define the size of the poster container */
+    /* width: 180px; */
+    /* Define a fixed width for the poster */
+}
+
+.trend img {
+    /* Make the image fill its parent span container */
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center center;
+    /* Ensures image covers area without distortion */
+    cursor: pointer;
+    border-radius: 4px;
+    /* Optional: Slight rounding for Netflix look */
+}
+
+.slider-arrow {
+
+    display: flex;
+    align-items: center;
+
+    position: sticky;
+    height: 95px;
+
+    border-radius: 5px;
+    font-size: 30px;
+    font-weight: 500;
+    background-color: rgba(60, 59, 59, 0.784);
+}
+
+.right-arrow {
+    right: 0;
+}
+
+.left-arrow {
+    left: 0;
+    /* ... other styles ... */
+}
+@media screen and (max-width: 1315px) {
+    .first{
+        width: 90%;
+        margin: auto auto;
+    }
+    
+}
+@media screen and (max-width: 439px) {
+    .first{
+        width: 80%;
+        margin: auto auto;
+    }
+    
+}
+
+.second * {
+    color: white;
+
+
+}
+
+.second {
+    width: 100%;
+    /* position: absolute; */
+
+}
+
+.more {
+    position: relative;
+    z-index: 10;
+
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+
+    padding: 15px 10px;
+    padding-left: 150px;
+
+}
+
+@media screen and (max-width: 585px) {
+    .more {
+        font-size: 25px;
+        padding-left: 55px;
+
+    }
+
+}
+
+.enjoy * {
+    box-sizing: border-box;
+}
+
+.enjoy {
+    width: 90%;
+
+    position: relative;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+
+    gap: 10px;
+    text-align: center;
+    justify-content: center;
+    /* box-sizing: border-box; */
+    margin: auto auto;
+
+}
+
+.enjoy div {
+    position: relative;
+    justify-content: center;
+
+
+    scrollbar-width: none;
+
+    width: 300px;
+    height: 300px;
+
+    align-items: center;
+
+    padding: 0;
+    margin: 0;
+
+    border-radius: 10px;
+    background-color: rgba(36, 17, 76, 0.608);
+}
+
+.enjoy div h2 {
+    padding: 5px;
+    position: relative;
+    top: 0px;
+
+}
+
+.enjoy div p {
+    hyphens: auto;
+    padding: 30px 5px;
+}
+
+[id="1"] {
+    position: relative;
+    left: 84px;
+    bottom: -41px
+}
+
+[id="2"] {
+    position: relative;
+    left: 84px;
+    bottom: -24px;
+
+}
+
+[id="3"] {
+    position: relative;
+    left: 84px;
+    bottom: -37px
+}
+
+[id="4"] {
+    position: relative;
+    left: 84px;
+    bottom: -10px;
+}
+
+@media screen and (max-width: 1315px) {
+    .enjoy div {
+        width: 200px;
+        height: 200px;
+        padding: 2px;
+
+    }
+
+    .enjoy div h2 {
+        font-size: smaller;
+    }
+
+    .enjoy div p {
+        font-size: smaller;
+    }
+
+    .enjoy div img {
+        width: 58px;
+    }
+
+    [id="1"] {
+        position: relative;
+        left: 62px;
+        bottom: 36px;
+    }
+
+    [id="2"] {
+        position: relative;
+        left: 68px;
+        bottom: 36px
+    }
+
+    [id="3"] {
+        position: relative;
+        left: 69px;
+        bottom: 33px
+    }
+
+    [id="4"] {
+        position: relative;
+        left: 71px;
+        bottom: 48px;
+    }
+
+}
+@media screen and (max-width: 860px) {
+    .enjoy{
+        flex-wrap: wrap;
+    }
+    
+}
+
+
+
+.faq {
+    width: 68%;
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 24px;
+    font-weight: 400;
+    margin: auto auto;
+}
+
+
+.faqbox:hover {
+    background-color: #5d5c5c;
+}
+
+.faqbox {
+    cursor: pointer;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #414141;
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    height: 100%;
+    color: white;
+    padding: 30px;
+}
+@media screen and (max-width :1000px) {
+    .faq{
+     
+      font-size:smaller;
+    }
+ 
+    
+}
+@media screen and (max-width: 439px) {
+   
+   
+   .faqbox{
+   padding: 15px;
+    gap: 2px;
+   }
+  
+    
+}
+
+.fuc {
+    font-weight: 600;
+    font-size: 30px;
+   
+    padding: 15px 10px;
+    padding-left: 150px;
+
+    color: white;
+
+}
+@media screen and (max-width: 585px) {
+    .fuc {
+        font-size: 20px;
+        padding-left: 50px;
+
+    }
+
+}
+.last {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+
+}
+
+.last .ready {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    padding: 20px;
+}
+
+.last .input {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+.last .input input {
+    width: 35vw;
+    padding: 15px 17px;
+
+}
+
+.last .getstr {
+    width: 30%;
+    font-size: 20px;
+    padding: 2px 20px;
+}
+@media  screen and (max-width: 732px) {
+    .last .input input {
+        width: 38vw;
+    }
+    .last .getstr{
+        width: 38%;
+    }
+    
+}
+.grid * {
+    text-decoration: underline;
+    color: #a3a3a3;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+
+
+}
+
+
+
+
+.grid {
+    /* 1. CONTAINER SETUP */
+    width: 90%;
+
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+
+
+    grid-template-areas:
+        "call call call call"
+        /* Row 1: The 'call' text spans all 4 columns */
+        "r11 r12 r13 r14"
+        /* Row 2: Four links */
+        "r21 r22 r23 r24"
+        /* Row 3: Four links */
+        "r31 r32 r33 r34"
+        /* Row 4: Four links */
+        "r41 r42 r43 .";
+    /* Row 5: Three links, one empty cell ('.') */
+    margin: auto auto;
+ padding-left: 50px;
+    gap: 20px;
+}
+
+.call span {
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.call {
+    cursor: auto;
+    text-decoration: none;
+    grid-area: call;
+
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+
+
+/* Row 2 Assignments */
+.link-1 {
+    grid-area: r11;
+}
+
+.link-2 {
+    grid-area: r12;
+}
+
+.link-3 {
+    grid-area: r13;
+}
+
+.link-4 {
+    grid-area: r14;
+}
+
+/* Row 3 Assignments */
+.link-5 {
+    grid-area: r21;
+}
+
+.link-6 {
+    grid-area: r22;
+}
+
+.link-7 {
+    grid-area: r23;
+}
+
+.link-8 {
+    grid-area: r24;
+}
+
+/* Row 4 Assignments */
+.link-9 {
+    grid-area: r31;
+}
+
+.link-10 {
+    grid-area: r32;
+}
+
+.link-11 {
+    grid-area: r33;
+}
+
+.link-12 {
+    grid-area: r34;
+}
+
+/* Row 5 Assignments */
+.link-13 {
+    grid-area: r41;
+}
+
+.link-14 {
+    grid-area: r42;
+}
+
+.link-15 {
+    grid-area: r43;
+}
+
+
+@media screen and (max-width: 650px) {
+    .grid {
+        grid-template-columns: 1fr;
+
+        /* Define 15 rows, each with one area name */
+        grid-template-areas:
+        "call"
+            "r11"
+            "r12"
+            "r13"
+            "r14"
+            "r21"
+            "r22"
+            "r23"
+            "r24"
+            "r31"
+            "r32"
+            "r33"
+            "r34"
+            "r41"
+            "r42"
+            "r43";
+        /* Note: the original empty slot "." is removed */
+    }
+}
+
+.done {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 118px;
+}
+
+.done .netflixindia {
+    color: #a3a3a3;
+    font-size: 14px;
+}
+@media  screen and (max-width: 439px) {
+    .done{
+        padding: 30px;
+    }
+    
+}
